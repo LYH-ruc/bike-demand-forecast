@@ -1,0 +1,5 @@
+# Keep the original record terminators for frozen CSV and the source checksums.
+* text=auto eol=lf
+*.csv -text
+*.png binary
+*.pdf binary
