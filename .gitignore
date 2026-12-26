@@ -1,0 +1,22 @@
+# Local interpreters, caches and editor settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+.env
+.env.*
+
+# Input data, local reruns, and reports that may contain personal information
+*.zip
+hour.csv
+day.csv
+/raw/
+/reproduction*/
+/output/regenerated/
+*+*+期末大作业.pdf
