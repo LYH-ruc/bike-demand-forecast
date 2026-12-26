@@ -1,0 +1,3 @@
+AM: model closer on 47/81 dates, MAE decrease 23.1%, median absolute errors 132.00 vs 132.72
+PM: model closer on 55/86 dates, MAE decrease 34.8%, median absolute errors 311.00 vs 198.22
+Verified frozen hashes, 78 fold scores, all 184 forecasts, 920 lag keys and 40 score rows.

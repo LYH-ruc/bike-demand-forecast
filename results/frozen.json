@@ -1,0 +1,151 @@
+{
+  "frozen_at": "2026-12-17T17:25:57+08:00",
+  "development_seconds": 5.715755417011678,
+  "python": "3.12.16",
+  "sklearn": "1.7.2",
+  "source": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+  "sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+  "code": {
+    "bike_data.py": "b39e1b4ab7b31bf71bb953e4df89c197821c236df8de3a158a9a089f1138db5b",
+    "metrics.py": "91ac1ce2744c25468998b4f8dd327843d9793f69322ddba016e51811914e241b",
+    "run.py": "e41b6a7ec260c478cd9a6abbf4a2c6eb0dbdde87a1dbb6cd00e4744a486cc247"
+  },
+  "evidence": {
+    "folds.csv": "01ad3bcb2eff9fdfea9e59580e79f0d91cf0ab3639c7f85ffbf0147c1177c098",
+    "validation.csv": "0cc4e8780e69b8ad0a6bc0c1d2d4a21fbb08cf29e80b6880bd5eb4bdf5194cf0"
+  },
+  "features": [
+    "weekday",
+    "month",
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_21",
+    "lag_28"
+  ],
+  "local_hour_starts": {
+    "AM": [
+      7,
+      8,
+      9
+    ],
+    "PM": [
+      16,
+      17,
+      18
+    ]
+  },
+  "issue": "D-1 20:00",
+  "delay_minutes": 30,
+  "start": "2011-01-01",
+  "holdout_start": "2012-10-01",
+  "holdout_stop_exclusive": "2013-01-01",
+  "grid": {
+    "ridge_1": {
+      "alpha": 1000
+    },
+    "ridge_2": {
+      "alpha": 100
+    },
+    "ridge_3": {
+      "alpha": 10
+    },
+    "ridge_4": {
+      "alpha": 1
+    },
+    "ridge_5": {
+      "alpha": 0.1
+    },
+    "ridge_6": {
+      "alpha": 0.01
+    },
+    "forest_1": {
+      "max_depth": 3,
+      "min_samples_leaf": 8,
+      "n_estimators": 300,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "forest_2": {
+      "max_depth": 3,
+      "min_samples_leaf": 2,
+      "n_estimators": 300,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "forest_3": {
+      "max_depth": 6,
+      "min_samples_leaf": 8,
+      "n_estimators": 300,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "forest_4": {
+      "max_depth": 6,
+      "min_samples_leaf": 2,
+      "n_estimators": 300,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "forest_5": {
+      "max_depth": null,
+      "min_samples_leaf": 8,
+      "n_estimators": 300,
+      "random_state": 42,
+      "n_jobs": 1
+    },
+    "forest_6": {
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "n_estimators": 300,
+      "random_state": 42,
+      "n_jobs": 1
+    }
+  },
+  "selection": {
+    "AM": {
+      "candidates": {
+        "ridge": "ridge_3",
+        "forest": "forest_6"
+      },
+      "winner": "ridge",
+      "pooled_mae": {
+        "week": 167.53649635036496,
+        "ridge_1": 268.5427050037343,
+        "ridge_2": 164.06573191593876,
+        "ridge_3": 158.4394532722483,
+        "ridge_4": 181.9007828211158,
+        "ridge_5": 197.59771588807826,
+        "ridge_6": 199.96810779137468,
+        "forest_1": 236.06058782123506,
+        "forest_2": 232.81297503155207,
+        "forest_3": 222.40910577400015,
+        "forest_4": 222.05278924973527,
+        "forest_5": 222.70847014492998,
+        "forest_6": 221.87186631495024
+      }
+    },
+    "PM": {
+      "candidates": {
+        "ridge": "ridge_3",
+        "forest": "forest_6"
+      },
+      "winner": "ridge",
+      "pooled_mae": {
+        "week": 340.26277372262774,
+        "ridge_1": 404.35798623123696,
+        "ridge_2": 299.0915335052709,
+        "ridge_3": 293.18378529457976,
+        "ridge_4": 317.9928882103657,
+        "ridge_5": 337.61886240344313,
+        "ridge_6": 340.8749327350687,
+        "forest_1": 360.1353410316885,
+        "forest_2": 355.3905772862843,
+        "forest_3": 343.55825995330883,
+        "forest_4": 338.6976006656614,
+        "forest_5": 343.4352125874977,
+        "forest_6": 338.4701960533383
+      }
+    }
+  }
+}
